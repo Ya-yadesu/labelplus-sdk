@@ -1,0 +1,17 @@
+[package]
+name = "labelplus-sdk"
+version = "0.1.0"
+edition = "2024"
+description = "Cross-platform Rust core SDK for reading, editing, and exporting LabelPlus projects with C/C++ and macOS Swift/Objective-C bindings"
+license = "BSD-2-Clause"
+readme = "README.md"
+repository = "https://github.com/syriku/labelplus-sdk"
+
+[lib]
+name = "labelplus_sdk"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows-core = "0.100.0"

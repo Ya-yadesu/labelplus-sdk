@@ -1,0 +1,45 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Native / compiled binaries and debug symbols
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.so
+*.dylib
+*.a
+*.o
+*.obj
+
+# macOS / SwiftPM / Xcode
+.build/
+.swiftpm/
+/macos/Artifacts/
+*.xcframework/
+*.framework/
+*.dSYM/
+DerivedData/
+*.xcuserdata/
+*.xccheckout
+*.moved-aside
+
+# IDE and editor state
+.vs/
+.idea/
+*.user
+*.suo
+*.swp
+*.swo
+*.bak
+*.orig
+*.rej
+*~
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
